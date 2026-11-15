@@ -1,5 +1,5 @@
 resource "cloudflare_zone" "this" {
-  name = "z3cyber.tech"
+  name = "z3cyber.dev"
 
   account = {
     id = var.cloudflare_account_id

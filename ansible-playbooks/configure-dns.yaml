@@ -10,9 +10,9 @@
       - "9.9.9.9"
       - "1.1.1.1"
     search_domains: 
-      - "local.z3cyber.tech"
-      - "k8s.z3cyber.tech"
-      - "z3cyber.tech"
+      - "local.z3cyber.dev"
+      - "k8s.z3cyber.dev"
+      - "z3cyber.dev"
     target_interfaces:
       - "eth0"
 

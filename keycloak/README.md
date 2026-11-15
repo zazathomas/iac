@@ -56,7 +56,7 @@ make check
 Run a plan with the remote workspace after authentication:
 
 ```sh
-terraform login terrapod.z3cyber.tech
+terraform login terrapod.z3cyber.dev
 terraform init
 terraform plan
 ```

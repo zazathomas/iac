@@ -2,7 +2,7 @@ terraform {
   required_version = ">= 1.5.0"
 
   backend "remote" {
-    hostname     = "terrapod.z3cyber.tech"
+    hostname     = "terrapod.z3cyber.dev"
     organization = "default"
 
     workspaces {
