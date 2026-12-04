@@ -168,7 +168,7 @@ locals {
       name     = "z3cyber.dev"
       type     = "MX"
       content  = "route2.mx.cloudflare.net"
-      priority = 5
+      priority = 56
       ttl      = 1
       proxied  = false
     }
@@ -176,7 +176,7 @@ locals {
       name     = "z3cyber.dev"
       type     = "MX"
       content  = "route1.mx.cloudflare.net"
-      priority = 9
+      priority = 81
       ttl      = 1
       proxied  = false
     }
@@ -184,11 +184,18 @@ locals {
       name     = "z3cyber.dev"
       type     = "MX"
       content  = "route3.mx.cloudflare.net"
-      priority = 94
+      priority = 26
       ttl      = 1
       proxied  = false
     }
 
+    txt_cloudflare_dkim = {
+      name    = "cf2024-1._domainkey.z3cyber.dev"
+      type    = "TXT"
+      content = "\"v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78k\" \"m4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB\""
+      ttl     = 1
+      proxied = false
+    }
     txt_spf = {
       name    = "z3cyber.dev"
       type    = "TXT"
