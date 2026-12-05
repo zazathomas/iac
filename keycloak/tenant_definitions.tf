@@ -84,7 +84,7 @@ locals {
           web_origins                  = ["https://curio.z3cyber.dev"]
           client_authenticator_type    = "client-secret"
           pkce_code_challenge_method   = "S256"
-          default_scopes               = ["email"]
+          default_scopes               = ["email", "profile"]
         }
 
         gateway = {
