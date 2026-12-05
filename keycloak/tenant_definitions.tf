@@ -73,6 +73,20 @@ locals {
           optional_scopes                       = ["address", "phone", "offline_access", "organization", "microprofile-jwt"]
         }
 
+        curio = {
+          protocol                     = "openid-connect"
+          client_id                    = "curio"
+          name                         = "curio"
+          access_type                  = "CONFIDENTIAL"
+          standard_flow_enabled        = true
+          direct_access_grants_enabled = false
+          valid_redirect_uris          = ["https://curio.z3cyber.dev/auth/oidc/callback"]
+          web_origins                  = ["https://curio.z3cyber.dev"]
+          client_authenticator_type    = "client-secret"
+          pkce_code_challenge_method   = "S256"
+          default_scopes               = ["email"]
+        }
+
         gateway = {
           client_id                             = "gateway-client"
           name                                  = "Gateway API Client"
