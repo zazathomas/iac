@@ -22,9 +22,10 @@ machine-to-machine access rather than reusing a browser client.
 
 ## Adoption and migration
 
-Use only `migrations/adoption/` for discovery and imports. After adoption, remove
-imports and generated files. Keep `moved.tf` only until every state has completed
-the address migration.
+For future adoptions, use the ignored output directories under
+`migrations/adoption/` for discovery and rendering. Remove temporary import
+blocks after adoption. Keep `moved` blocks until every affected state has
+completed the address migration.
 
 ## Recovery
 

@@ -15,8 +15,8 @@ is added to Terraform.
   brought under the realm security baseline when their ownership is approved.
 - Authentication flows, event listeners, and provider capabilities not exposed
   by the pinned provider require a reviewed bootstrap or Admin API migration.
-- Any resource that the provider cannot import safely belongs under
-  `migrations/adoption/` until it has an approved steady-state owner.
+- A resource that the provider cannot import safely stays unmanaged until it
+  has an approved steady-state owner and a safe adoption path.
 
 Update this file when discovery finds an object skipped by policy or when the
 provider adds support for a deferred resource.

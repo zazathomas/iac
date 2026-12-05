@@ -17,7 +17,6 @@ radius, create a separate environment or state configuration.
   group, and mapper model.
 - `policies/`: Rego policies for plan-level identity controls.
 - `tests/`: offline renderer, discovery, fixture, and policy tests.
-- `migrations/adoption/`: temporary discovery and import material only.
 - `scripts/`: discovery and migration helpers, never the canonical source.
 
 ## Ownership model
@@ -84,8 +83,9 @@ modules, not in application definitions.
 
 ## Adoption workflow
 
-Adoption material belongs under `migrations/adoption/` and is not steady-state
-configuration:
+For future adoptions, use the discovery and rendering scripts to generate local
+review material. Their default output paths under `migrations/adoption/` are
+ignored by Git:
 
 ```sh
 python3 scripts/discover.py --realm homelab
@@ -102,6 +102,6 @@ contains environment-specific metadata.
 - Do not commit state, plans, `.tfvars`, credentials, or generated discovery data.
 - Do not add wildcard redirects or origins without a reviewed exception.
 - Do not bypass policy checks in the tenant model.
-- Treat `moved.tf` as temporary state-migration code. Remove it after all states
-  have completed the layout migration.
+- Keep any future `moved` blocks until all affected states have completed the
+  address migration.
 - Review destructive changes separately from normal application changes.

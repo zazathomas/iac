@@ -9,31 +9,14 @@ The provider reads `CLOUDFLARE_API_TOKEN` from the environment. The token needs 
 ```sh
 cd /Users/zaza/Desktop/Projects/iac/cloudflare
 export TF_VAR_cloudflare_account_id='your-cloudflare-account-id'
-export TF_VAR_cloudflare_zone_id='your-z3cyber-dev-zone-id'
 export CLOUDFLARE_API_TOKEN='...'
 terraform login terrapod.z3cyber.dev
-terraform init -migrate-state
+terraform init
 terraform plan
 terraform apply
 ```
 
-State is stored in the `cloudflare` workspace on `https://terrapod.z3cyber.dev`. The zone import is declared in `zone.tf` and will run during `terraform apply`.
-
-## Import existing DNS records
-
-The import script is only needed when the records already exist in the new Cloudflare zone. For an empty zone, `terraform apply` creates the records from `records.tf`.
-
-```sh
-terraform apply -target=cloudflare_zone.this
-./import-records.sh
-terraform plan
-```
-
-The script requires `curl`, `jq`, and `TF_VAR_cloudflare_zone_id`. It imports records using addresses such as:
-
-```sh
-terraform import 'cloudflare_dns_record.this["a_apex"]' "$TF_VAR_cloudflare_zone_id/<dns-record-id>"
-```
+State is stored in the `cloudflare` workspace on `https://terrapod.z3cyber.dev`. Use that workspace so Terraform can find the zone and DNS records it already manages.
 
 ## Review before applying
 
