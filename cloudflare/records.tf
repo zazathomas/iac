@@ -71,6 +71,13 @@ locals {
       ttl     = 1
       proxied = true
     }
+    cname_render_curio = {
+      name    = "render.curio.z3cyber.dev"
+      type    = "CNAME"
+      content = "a2364c18-6dbc-4824-973b-af1e25830511.cfargotunnel.com"
+      ttl     = 1
+      proxied = true
+    }
     cname_em585137 = {
       name    = "em585137.z3cyber.dev"
       type    = "CNAME"
