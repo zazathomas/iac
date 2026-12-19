@@ -1,12 +1,5 @@
 locals {
   dns_records = {
-    a_addr = {
-      name    = "addr.z3cyber.dev"
-      type    = "A"
-      content = "79.97.31.82"
-      ttl     = 1
-      proxied = false
-    }
     a_traefik_01_local = {
       name    = "traefik-01.local.z3cyber.dev"
       type    = "A"
