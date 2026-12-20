@@ -93,7 +93,7 @@ locals {
       proxied = false
     }
     cname_s3_api = {
-      name    = "s3-api.z3cyber.dev"
+      name    = "api-s3.z3cyber.dev"
       type    = "CNAME"
       content = "a2364c18-6dbc-4824-973b-af1e25830511.cfargotunnel.com"
       ttl     = 1
